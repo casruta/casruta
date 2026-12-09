@@ -1,5 +1,3 @@
-# Kacper Ruta
-
 I use public data to study education funding, crime, and the economy in Canada. I studied philosophy at the University of Alberta. I share the code, source data, and methods behind my charts so readers can check the results.
 
 ## Projects
